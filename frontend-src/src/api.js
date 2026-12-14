@@ -10,8 +10,8 @@
  * same-origin, so again no CORS is needed.
  */
 
-// Detect base URL: empty string means "use the origin that served the page"
-const API_BASE = import.meta.env.DEV ? "" : "";
+// Vercel frontend deployments point to the separately hosted API backend.
+const API_BASE = (import.meta.env.VITE_API_BASE || "").replace(/\/$/, "");
 
 export class ApiError extends Error {
   constructor({ status, title, message, details }) {

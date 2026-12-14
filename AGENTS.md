@@ -245,3 +245,13 @@ Implemented in `backend/src/services/pollingService.js`, `backend/src/poll-repos
 - Further UI work (not started): a picker for existing postings/repositories/assessments, which needs new `GET` endpoints; and richer evidence display (code excerpts / diff view) beyond the current file + line-range links.
 
 Prefer the smallest implementation that proves the complete change-detection and reassessment loop. Optional resume editing, career research, learning plans, and multi-repository support are outside the initial MVP unless the team explicitly expands scope.
+
+
+## Required Photos
+- click the following photos and save in ./Screenshots
+- Required photos are
+  - screenshot of http://localhost:3000/app/
+  - [ Insert screenshot: Step 1 – pasted job posting and extracted requirements ]
+  - [ Insert screenshot: Step 2 – repository owner/name entered and indexing completed ]
+  - [ Insert screenshot: Step 3 – assessment in progress (FlowStatus) ]
+  - [ Insert screenshot: results – verdict, explanation, confidence and code links per requirement ]

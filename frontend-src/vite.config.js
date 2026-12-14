@@ -6,7 +6,7 @@ export default defineConfig({
   plugins: [react(), tailwindcss()],
   // Output to the frontend/ directory so the Express server can serve it at /app/
   build: {
-    outDir: "../frontend",
+    outDir: process.env.VERCEL ? "dist" : "../frontend",
     emptyOutDir: true,
   },
   // Vite dev server proxies API requests to the backend so you can develop without CORS issues
@@ -17,5 +17,5 @@ export default defineConfig({
     },
   },
   // Matches Express serving at /app/ — set base only for production build
-  base: "/app/",
+  base: process.env.VERCEL ? "/" : "/app/",
 });
